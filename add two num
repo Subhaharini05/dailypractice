@@ -1,0 +1,7 @@
+class main{
+Public static void main (system.args){
+int a,b = 5,10 ;
+inc c = a+b;
+System.out.println("sum =" ,a+b);
+}
+}
